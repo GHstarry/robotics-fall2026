@@ -1,0 +1,2 @@
+1. This activity made more interested in how to make a robot behave responsibly. It made me realize that deciding what the robot should and should not do for certain scenarios is extremely important in getting the robot to behave responsibly.
+3. I see much value in in testing and making robots more responsible in order to better integrate robotics with humans ethically.
